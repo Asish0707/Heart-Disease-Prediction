@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/KALYAN/Desktop/Heart%20Disease%20Prediction/mlruns/0/models/m-1b9173ebb0fe4f4e85d4ea04fbdb871a/artifacts
+creation_timestamp: 1783489506138
+experiment_id: '0'
+last_updated_timestamp: 1783489520501
+model_id: m-1b9173ebb0fe4f4e85d4ea04fbdb871a
+model_type: null
+name: Model
+source_run_id: 95cdb43ada924fc9aa2c1fe91864ef2e
+status: 3
+status_message: null
